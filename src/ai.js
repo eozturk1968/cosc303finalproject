@@ -177,7 +177,7 @@ export function is_game_over(board) {
 
 
 
-export function minimax(board, depth, is_maximizing) {
+export function minimax(board, depth, is_maximizing, alpha = -Infinity, beta = Infinity) {
     
     // 1. Base Case
     if (depth === 0 || is_game_over(board)) {
@@ -207,12 +207,15 @@ export function minimax(board, depth, is_maximizing) {
             // Extra Turn Rule
             let next_is_maximizing = (landed_in_store) ? is_maximizing : !is_maximizing;
 
-            let eval_result = minimax(new_board, depth - 1, next_is_maximizing);
+            let eval_result = minimax(new_board, depth - 1, next_is_maximizing, alpha, beta);
 
             if (eval_result.score > max_eval) {
                 max_eval = eval_result.score;
                 best_move = i;
             };
+
+            alpha = Math.max(alpha, max_eval);
+            if (beta <= alpha) break;
         }
         return { score: max_eval, move: best_move };
     }
@@ -230,12 +233,15 @@ export function minimax(board, depth, is_maximizing) {
             // Extra Turn Rule
             let next_is_maximizing = (landed_in_store) ? is_maximizing : !is_maximizing;
 
-            let eval_result = minimax(new_board, depth - 1, next_is_maximizing);
+            let eval_result = minimax(new_board, depth - 1, next_is_maximizing, alpha, beta);
 
             if (eval_result.score < min_eval) {
                 min_eval = eval_result.score;
                 best_move = i;
             }
+
+            beta = Math.min(beta, min_eval);
+            if (beta <= alpha) break;
         }
         return { score: min_eval, move: best_move };
     }

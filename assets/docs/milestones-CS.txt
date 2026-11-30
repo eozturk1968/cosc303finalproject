@@ -32,7 +32,7 @@ Progress:
   smoothly with the ai 'score' function. This shouldn't be too hard.
 
 - 11/16/26
-- 2 hours adjusting ai.js file
+- 2 hours adjusting ai.js file 
 - Total: 7 hours
 - Summary (11/16/26)
 - Changed up ai.js quite a bit
@@ -50,7 +50,17 @@ Progress:
 
 - 11/21/26
 - 2.5 hours
+- Total (12.5 hours)
 - verified ai.js and ensure that it works properly
 - added bench.js, program simulates n games at depth d and prints results
+
+- 11/30/26
+- Plan: Add pruning, add some randomness for easy (maybe medium) difficulty.
+- Time: 2 hours
+- Total (14.5 hours)
+- Added alpha/beta pruning, reduced time for depth by around ~14x
+- Changed easy, medium, hard depths to 2, 5, 10, respectively
+- Next Steps: either try to slightly optimize ai eval function 
+    (although think its good enough for now) or try to make visuals / GUI better
 
 - Repo: https://github.com/eozturk1968/cosc303finalproject/tree/main/src 

@@ -138,6 +138,6 @@ function run_depth_matchup({ games = 20, p1_depth = 2, p2_depth = 4, alternate_s
 }
 
 // Example: test a few depth pairings (keep game counts modest at higher depths until alpha-beta is in)
-run_depth_matchup({ games: 20, p1_depth: 1, p2_depth: 3, alternate_starter: true });
-run_depth_matchup({ games: 20, p1_depth: 2, p2_depth: 4, alternate_starter: true });
-run_depth_matchup({ games: 10, p1_depth: 3, p2_depth: 5, alternate_starter: true });
+run_depth_matchup({ games: 20, p1_depth: 2, p2_depth: 5, alternate_starter: true });
+run_depth_matchup({ games: 20, p1_depth: 2, p2_depth: 10, alternate_starter: true });
+run_depth_matchup({ games: 10, p1_depth: 5, p2_depth: 10, alternate_starter: true });
