@@ -32,8 +32,8 @@ Progress:
   smoothly with the ai 'score' function. This shouldn't be too hard.
 
 - 11/16/26
-- 2 hours adjusting ai.js file 
-- Total: 7 hours
+- 3 hours adjusting ai.js file 
+- Total: 8 hours
 - Summary (11/16/26)
 - Changed up ai.js quite a bit
 - Cleaned up and simplified score function which compares a final and initial board state
@@ -42,25 +42,27 @@ Progress:
 
 - 11/17/26
 - 3 hours adjusting ai.js, adding playable test thing (play.js)
-- Total: 10 hours
+- Total: 11 hours
 - functioning minimax ai heuristic function with various depths (1 = easy, 3 = medium, 5 = hard)
 - ideas now is to implement to frontend and ensure works properly
 - reach goals could be adding pruning to function to get even more depth for impossible mode
 - also possibility of machine learning type of thing to help determine best weights for evaluation function
 
 - 11/21/26
-- 2.5 hours
-- Total (12.5 hours)
+- 3 hours
+- Total (14 hours)
 - verified ai.js and ensure that it works properly
 - added bench.js, program simulates n games at depth d and prints results
 
 - 11/30/26
-- Plan: Add pruning, add some randomness for easy (maybe medium) difficulty.
-- Time: 2 hours
-- Total (14.5 hours)
-- Added alpha/beta pruning, reduced time for depth by around ~14x
+- Learned and add alpha/beta pruning tried to learn .html, .css, and add different sprites to the game
+  to clean up GUI... and horribly failed. 
+- Time: 6 hours
+- Total (20 hours)
+- Added alpha/beta pruning, reduced time for depth by around ~14x (making depth 10, 11, 12 reasonable)
 - Changed easy, medium, hard depths to 2, 5, 10, respectively
-- Next Steps: either try to slightly optimize ai eval function 
-    (although think its good enough for now) or try to make visuals / GUI better
+- Made some sprites quickly, tried to implement and clean up GUI. Made some progress, then suddenly
+  broke everything and couldn't figure out what went wrong. Decided it was a good idea to call it a wash.
+  Time well spent :) maybe another time
 
 - Repo: https://github.com/eozturk1968/cosc303finalproject/tree/main/src 
