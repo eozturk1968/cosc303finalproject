@@ -9,7 +9,11 @@ until either side empties out all 6 of their pits. The user with the most stones
 **How to run online:**
 Use the version hosted on GitHub Pages - https://eozturk1968.github.io/cosc303finalproject/src/index.html
 
-**How to run locally:** Due to the nature of the javascript files it is best to run a localhost server in order for everything to function correctly. In a terminal within the project folder run (py -3 -m http.server) and then to access it through your browser go to (http://localhost:8000/src/index.html). This will allow you to run the code locally. 
+**How to run locally:** Due to the nature of the javascript files it is best to run a localhost server in order for everything to function correctly.
+
+1) In a terminal within the main project folder run *py -3 -m http.server*
+2) Then to access it through your browser go to *http://localhost:8000/src/index.html*
+3) Enjoy the game.
 
 **AI Usage Statement** 
 Colin Sprague: AI was used to find inspiration, clean up ideas, ensure organization of code and data structures, debug issues, and help write testbenches. Examples: deriving and learning about minimax functions, naming variables in a consistent and clear manner (especially with differing perspectives of minimax function), setting up bench.sv to verify ai works as intended. 
