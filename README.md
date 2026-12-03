@@ -17,7 +17,7 @@ Use the version hosted on GitHub Pages - https://eozturk1968.github.io/cosc303fi
 2) Then to access it through your browser go to *http://localhost:8000/src/index.html*
 3) Enjoy the game.
 
-**Goals**: We met our desired goal. A functioning and browser-playable Mancala game with clear user-interface, GUI, and an AI opponent with varying difficulties was created. Given more time, next steps would include polishing aspects of the game. That would include cleaning up the GUI for a more professional look, adjusting front-end communication and back-end algorithms for more responsive gameplay, and adjusting AI play style for more variability and enjoyment.
+**Goals**: We met our desired goal. A functioning and browser-playable Mancala game with clear user-interface, GUI, and an AI opponent with varying difficulties was created. Given more time, next steps would include polishing aspects of the game. That would include cleaning up the GUI for a more professional look, adjusting front-end communication and back-end algorithms for more responsive gameplay, and adjusting AI play style for more variability and enjoyment. Regarding AI, even easy mode seems very challenging. Adjusting so the AI selects random moves occasionally, or randomly selects one of its top 3-4 moves would make clear improvement.
 
 **What We Learned and Time Logs:**
 
@@ -28,6 +28,6 @@ Colin Sprague: At a higher level of code, I learned about heuristic functions, m
 
 **AI Usage Statement** 
 
-Colin Sprague: AI was used to find inspiration, clean up ideas, ensure organization of code and data structures, debug issues, and help write testbenches. Examples: deriving and learning about minimax functions, naming variables in a consistent and clear manner (especially with differing perspectives of minimax function), setting up bench.sv to verify ai works as intended. 
+Colin Sprague: AI was used to find inspiration, clean up ideas, ensure organization of code and data structures, debug issues, and help write testbenches. Chat logs were not saved. AI was used to derive ideas to implement and optimize the AI function (learn about minimax, alpha / beta pruning, maintaining consistency across file; I strategized and wrote the core implementation of ai.js). Testbench files (bench.js, bench_2.js) were written by AI to verify ai.js. Files were analyzed and manipulated further to do as intended. 
 
 Luke Renner: AI (Claude) was used minimally, only for debugging purposes. Relied more on testing myself and online resources.
