@@ -4,7 +4,6 @@ Luke Renner (lrenner2), Colin Sprague (cspragu5), and Erdinc Ozturk (eozturk)
 **Game:** Online, one-player mancala game versus computer player.
 
 **How it works:** User can begin and select a difficulty to play against. User will play by selecting a pit. Stones are dispersed from the selected pit, moving counter-clockwise where one stone is dropped in one pit (of twelve) consecutively; stones skip over opponent goals. Turns alternate after each move unless the "Extra Turn Rule" occurs. The winner is determined by the player who contains more stones in their goal. The game ends when all pits of a single player are empty; remaining stones go to the other player. 
-* Special Rules:
 * Extra Turn Rule: If the final stone ends in the player's goal, that player gets an additional turn.
 * Capture Rule: If the final stone ends in an empty pit of the player AND the opponent has stones in the opposing pit, the player places all opposing and personal stones of the two pits into their goal.
 Detailed instructions are also listed in the game.
