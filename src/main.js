@@ -236,7 +236,7 @@ function gamePlay()
 }
 
 //Search depth for each difficulty (Easy: 0, Medium: 1, Hard: 2)
-const DEPTHS = [2, 5, 10];
+const DEPTHS = [1, 4, 10];
 
 //Convert nums/scoreRegion into the 14-slot board ai.js uses:
 //[0-5] player pits, [6] player store, [7-12] AI pits, [13] AI store
