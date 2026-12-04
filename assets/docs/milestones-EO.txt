@@ -1,11 +1,59 @@
-[40 pts]*[1/20] = 2 pts per hour
+[40 pts]*[1/18] = ~2.2 pts per hour
 
-+2  Comfortable with JavaScript
-+2  Comfortable with Mancala rules (sowing, captures, extra turns, end game)
-+10 Develop core game logic (board state, valid moves, sowing, captures, extra turn, game over, winner)
-+4  Test suite for game logic (node test_mancala.js)
-+10 Build playable board in the browser (HTML/CSS pits + stores, click a pit to move)
-+6  Turn display, score display, game-over / winner screen, restart button
-+6  Expose clean API (move, isValidMove, board, current) so Computer Player can plug in
++4  Comfortable with JavaScript
++2  Comfortable with Mancala rules
++20 Develop core game logic (board, moves, sowing, captures, extra turns, game over)
++8  Write test suite to verify every rule
++6  Connect game logic to Computer Player and difficulty buttons
 
-+?  Two-player vs computer mode select, move highlighting, seed animation
++?  Improved GUI, animations, sound effects
+
+Progress:
+10/21/26
+- 1    hour understanding syntax of javascript
+- 1    hour learning full rules of mancala (sowing, captures, extra turns, end game)
+- 1    hour planning board state and function layout
+- Total: 3 hours
+- Summary (10/21/26) -
+- Got comfortable with javascript basics and the full rules of the game
+- Planned how the board will be stored and which functions the game needs
+
+10/24/26
+- 3 hours implementing board state, valid move check, and sowing
+- Total: 6 hours
+- Summary (10/24/26) -
+- Code Contribution: mancala.js -> created + pushed by me
+- Board state set up, isValidMove and basic sowing working
+- Stones correctly skip the opponent's goal
+- Reflection + Steps -
+- Sowing went well once I got the board indexing right
+- Next: captures, extra turns, game over, and winner
+
+11/16/26
+- 3 hours implementing captures, extra turn rule, game over detection, and winner
+- Total: 9 hours
+- Summary (11/16/26)
+- Capture rule only triggers on the player's own empty pit when the opposite pit has stones
+- Game ends when one side is empty; remaining stones go to the other player
+- Next: write tests to make sure every rule actually works
+
+11/18/26
+- 4 hours writing test suite (test_mancala.js)
+- Total: 13 hours
+- Run with: node test_mancala.js
+- Tests cover sowing, skipping opponent goal, captures, extra turns, game over, and winner
+- Caught a few edge cases early (capture on last stone, empty side at game end)
+
+11/21/26
+- 2 hours cleaning up game logic interface with Colin
+- Total: 15 hours
+- Agreed on a clean set of functions (move, isValidMove, board, current) so ai.js can plug in
+- Learned how important it is to agree on an interface before splitting up work
+
+11/30/26
+- 3 hours connecting Easy, Medium, Hard buttons to the Computer Player
+- Total: 18 hours
+- Each difficulty now changes how far ahead the AI searches (depth 2, 5, 10)
+- Verified full games run start to finish in the browser
+
+- Repo: https://github.com/eozturk1968/cosc303finalproject/tree/main/src
